@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="J_oHuh-TL06PiIYyeyPEBg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ritrjpm450.examly.io/login" DesignTimeRectangle="1129, 620, 475, 50" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='' class='t-block t-rounded-4 t-outline-none t-border-none t-m-auto t-relative t-font-medium t-transition-[all_0.2s_ease-in-out] t-w-full t-bg-primary t-text-white t-h-40' aaname='Next' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Next' /&gt;" Guid="905cfc66-8f20-46ad-bdd7-62f62877fc33" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ramco Institute of Technology' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1345, 631, 44, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Next' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Next' /&gt;" Guid="19409663-ec71-417b-a7fe-b9b383ee1013" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="47cefb4608a7da960246491dc7056326.jpg" xmlns="">0EbwVcB-GBEGdhd3nIC6ccg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

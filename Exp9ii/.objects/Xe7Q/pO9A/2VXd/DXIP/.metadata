@@ -1,0 +1,14 @@
+﻿{
+  "Name": "grouping",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "DXIPH-KFKkShnfNJTNEq4A",
+  "Reference": "Ju6SXKze3EmNoPxKVF2Z_g/DXIPH-KFKkShnfNJTNEq4A",
+  "ParentRef": "Ju6SXKze3EmNoPxKVF2Z_g/2VXdtEFT40WAxYew-urD4w",
+  "Created": "2026-03-23T08:55:36.9727632Z",
+  "Updated": "2026-03-23T08:55:36.9727632Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

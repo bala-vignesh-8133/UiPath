@@ -1,0 +1,13 @@
+﻿{
+  "Name": "NVIDIA GeForce Overlay",
+  "Type": "Screen",
+  "Id": "-E92Nw2IPk-lc_OSrEy9rQ",
+  "Reference": "PlXMXfcUTkq-Vz1yzzEYeA/-E92Nw2IPk-lc_OSrEy9rQ",
+  "ParentRef": "PlXMXfcUTkq-Vz1yzzEYeA/U7uIS4VqWk64gTwJ_QjTsw",
+  "Created": "2026-03-23T07:12:17.9861282Z",
+  "Updated": "2026-03-23T07:12:17.9861282Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

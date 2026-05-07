@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Find Unicorn Name",
+  "Type": "Screen",
+  "Id": "WRg9ldDZQ0Si8Zyj3rKFng",
+  "Reference": "VMIvrCsGaUKOjEys6MBN_w/WRg9ldDZQ0Si8Zyj3rKFng",
+  "ParentRef": "VMIvrCsGaUKOjEys6MBN_w/IUQyJKUbUUiQ76Y1A5a8Ew",
+  "Created": "2026-02-25T04:26:53.8916917Z",
+  "Updated": "2026-02-25T04:26:53.8916917Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Recycle Bin - File Explorer",
+  "Type": "Screen",
+  "Id": "rY4_GgvDK0aINyAY9dAlVA",
+  "Reference": "8n996Ien702ZA3CTGVaOQw/rY4_GgvDK0aINyAY9dAlVA",
+  "ParentRef": "8n996Ien702ZA3CTGVaOQw/2BQjWfdFYUymRdMhsYuXjQ",
+  "Created": "2026-01-12T13:18:21.0306855Z",
+  "Updated": "2026-01-12T13:18:21.0306855Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome: Ramco Institute of Technology",
+  "Type": "Screen",
+  "Id": "F5QKF3rXZk2NAWTzOHGEIg",
+  "Reference": "PlXMXfcUTkq-Vz1yzzEYeA/F5QKF3rXZk2NAWTzOHGEIg",
+  "ParentRef": "PlXMXfcUTkq-Vz1yzzEYeA/pxRKCsODS0WjqumZbTUu9A",
+  "Created": "2026-03-16T06:52:39.7998271Z",
+  "Updated": "2026-03-16T06:52:39.7998271Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

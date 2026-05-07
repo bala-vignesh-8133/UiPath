@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CZA032owREWYdFVa_l0x6w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ritrjpm450.examly.io/dashboard" DesignTimeRectangle="9, 307, 94, 80" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;app-root&amp;gt;div&amp;gt;app-sidebar&amp;gt;div&amp;gt;ul&amp;gt;li&amp;gt;a&amp;gt;div' idx='2' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' class='t-flex t-items-center t-py-12 t-pl-20 lg:t-pl-0 hover:t-text-white hover:t-from-primary hover:t-bg-gradient-to-br hover:t-to-primary/10 t-relative lg:t-cursor-pointer lg:t-flex-col lg:t-justify-center lg:t-my-0 lg:t-mx-auto lg:t-px-0 lg:t-text-center lg:t-mb-2 t-h-48 lg:t-h-64 t-text-white/70' tag='DIV' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Courses' /&gt;" Guid="821669ee-9c96-49b0-b133-202d24c52fbd" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ramco Institute of Technology' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="0dfbc5b039a92c52ccf6e7de38cab0ff.png" xmlns="">00CjET0uBRkGNe1LD6fmVmA</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

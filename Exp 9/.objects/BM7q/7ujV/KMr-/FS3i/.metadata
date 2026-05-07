@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Username Password Login…",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "FS3iFBEoN0OJXafnOncQJA",
+  "Reference": "PlXMXfcUTkq-Vz1yzzEYeA/FS3iFBEoN0OJXafnOncQJA",
+  "ParentRef": "PlXMXfcUTkq-Vz1yzzEYeA/KMr--mx0-ESzhX7HSIifXg",
+  "Created": "2026-03-23T07:13:20.1781446Z",
+  "Updated": "2026-03-23T07:13:20.1781446Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "RIT ERP LOGIN",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "64cl1U3YH0GXg51LzX8y8Q",
+  "Reference": "PlXMXfcUTkq-Vz1yzzEYeA/64cl1U3YH0GXg51LzX8y8Q",
+  "ParentRef": "PlXMXfcUTkq-Vz1yzzEYeA/KMr--mx0-ESzhX7HSIifXg",
+  "Created": "2026-03-23T07:09:38.1577164Z",
+  "Updated": "2026-03-23T07:09:38.1577164Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

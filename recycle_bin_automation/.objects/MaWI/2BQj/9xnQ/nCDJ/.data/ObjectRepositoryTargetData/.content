@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Ox2v1omS106LMq_Tp17E4Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="a87ba1de-3760-4994-ba27-9545afddc5fe" CvElementArea="731, 117, 183, 50" CvType="Button" DesignTimeRectangle="731, 117, 183, 50" ElementType="Button" Guid="2fe6eb83-225e-4fee-af5d-b7f1b9e9b8d7" ScopeSelectorArgument="&lt;wnd app='explorer.exe' cls='CabinetWClass' title='Recycle Bin - File Explorer' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b5cab7369d809109b3db78cee929b5ad.png" xmlns="">0CfIrk5jCgUCQOV1zWImffw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

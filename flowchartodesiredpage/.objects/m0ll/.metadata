@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Home - Classroom",
+  "Type": "App",
+  "Id": "m0ll0GFRwk-EzVBTFXf_Tg",
+  "Reference": "nCRDNZu5e0O9SKdOk-31zA/m0ll0GFRwk-EzVBTFXf_Tg",
+  "Created": "2026-02-24T09:46:21.4143106Z",
+  "Updated": "2026-02-24T09:46:21.4143106Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

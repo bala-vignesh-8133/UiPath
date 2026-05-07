@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZmMGVm75V0S6ggsBNtyUPw" Reference="VMIvrCsGaUKOjEys6MBN_w/cmz8RbAC3UKOZQMPk50SmA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpasamples.com/findunicornname" CVScreenId="8a1e3a64-a7a2-4369-a381-7f9d4508b007" CvElementArea="854, 574, 230, 59" CvTextArea="880, 595, 176, 18" CvTextArgument="Get Unicorn Name" CvType="Button" DesignTimeRectangle="857, 575, 225, 55" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='getNameButton' tag='BUTTON' /&gt;" Guid="0d7a823c-7a7b-42e1-bad3-5aa2469013ab" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Find Unicorn Name' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f032c625fe8a7ed0c2718382b90198bf.jpg" xmlns="">0BCXRjlotKU6HPltQvfxd5g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

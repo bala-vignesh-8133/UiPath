@@ -1,0 +1,14 @@
+﻿{
+  "Name": "editable text DD-MM-YYYY",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "J2vzjLvJ7UGdg_maNOG3Ew",
+  "Reference": "Ju6SXKze3EmNoPxKVF2Z_g/J2vzjLvJ7UGdg_maNOG3Ew",
+  "ParentRef": "Ju6SXKze3EmNoPxKVF2Z_g/wZWUqEQ_vUqaPqXneYzv_Q",
+  "Created": "2026-03-23T08:59:35.0988472Z",
+  "Updated": "2026-03-23T08:59:35.0988472Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

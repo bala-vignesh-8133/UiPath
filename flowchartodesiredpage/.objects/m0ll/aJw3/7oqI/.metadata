@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Home - Classroom(1)",
+  "Type": "Screen",
+  "Id": "7oqIn7vRFkST349hTfa2HQ",
+  "Reference": "nCRDNZu5e0O9SKdOk-31zA/7oqIn7vRFkST349hTfa2HQ",
+  "ParentRef": "nCRDNZu5e0O9SKdOk-31zA/aJw37OkwkEu9qqLv_66EAA",
+  "Created": "2026-02-24T10:31:24.1755436Z",
+  "Updated": "2026-02-24T10:31:24.1755436Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

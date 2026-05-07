@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7XJDQHd6q0GqWioThb9Rpg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" DesignTimeRectangle="152, 115, 1543, 51" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;ctrl name='New tab - Google Chrome – Bala (Vignesh)' role='pane' /&gt;&lt;ctrl name='riterp search from history, press tab then enter to remove sugge*' role='list item' /&gt;&lt;ctrl idx='5' role='pane' /&gt;" FuzzySelectorArgument="&lt;ctrl name='New tab - Google Chrome – Bala (Vignesh)' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='riterp search from history, press tab then enter to remove sugge*' role='list item' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='' role='pane' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="9b4a101d-c4b4-4c27-9287-98f64332267e" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='New tab - Google Chrome' /&gt;" SearchSteps="Selector" SelectionStrategy="AA" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="25f0b74b6ba24cc6203de5679c5f1500.png" xmlns="">0928dwEr1A0SeSDnD3-EKRw</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

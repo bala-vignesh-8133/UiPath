@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome A. P. J. Abdul Kalam - Wikipedia",
+  "Type": "Screen",
+  "Id": "TtoASRjsBEG5hsmRCyKMCg",
+  "Reference": "8eHroMbh-kC1SYBdiqq0GQ/TtoASRjsBEG5hsmRCyKMCg",
+  "ParentRef": "8eHroMbh-kC1SYBdiqq0GQ/rThElcF0GE-kiV8murMjHQ",
+  "Created": "2026-02-23T04:25:23.8181208Z",
+  "Updated": "2026-02-23T04:25:23.8181208Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "Name": "recycle_bin_automation",
+  "ProjectType": "Process",
+  "Description": "Emptying the recycle bin",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome: Gmail",
+  "Type": "App",
+  "Id": "PF3p4RsyrEeF4tJ5gEUVmQ",
+  "Reference": "PlXMXfcUTkq-Vz1yzzEYeA/PF3p4RsyrEeF4tJ5gEUVmQ",
+  "Created": "2026-03-16T06:08:10.6377883Z",
+  "Updated": "2026-03-16T06:08:10.6377883Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

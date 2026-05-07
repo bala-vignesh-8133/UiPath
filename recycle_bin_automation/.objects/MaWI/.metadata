@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Recycle Bin - File Explorer",
+  "Type": "App",
+  "Id": "MaWISTl5ska2sAFxmMi3XA",
+  "Reference": "8n996Ien702ZA3CTGVaOQw/MaWISTl5ska2sAFxmMi3XA",
+  "Created": "2026-01-12T13:18:20.6079489Z",
+  "Updated": "2026-01-12T13:18:20.6079489Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

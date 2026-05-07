@@ -1,0 +1,14 @@
+﻿{
+  "Name": "editable text Register …",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "ImrnjuNbikSenwZHm6w89Q",
+  "Reference": "PlXMXfcUTkq-Vz1yzzEYeA/ImrnjuNbikSenwZHm6w89Q",
+  "ParentRef": "PlXMXfcUTkq-Vz1yzzEYeA/KMr--mx0-ESzhX7HSIifXg",
+  "Created": "2026-03-23T07:13:42.2707152Z",
+  "Updated": "2026-03-23T07:13:42.2707152Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

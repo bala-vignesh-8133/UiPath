@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Intermediate D3D Window",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "ZjMJzo6bxU2qA7clsUwSgA",
+  "Reference": "PlXMXfcUTkq-Vz1yzzEYeA/ZjMJzo6bxU2qA7clsUwSgA",
+  "ParentRef": "PlXMXfcUTkq-Vz1yzzEYeA/srbLoF23QESRvgDJKSRG5A",
+  "Created": "2026-03-23T08:49:17.9769515Z",
+  "Updated": "2026-03-23T08:49:17.9769515Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

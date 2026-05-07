@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PnM4DJmEcUenijYGl6bdJA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="22c4beb7-d1a0-4a32-90bc-d5fe4f6a0379" CvElementArea="323, 247, 102, 35" CvTextArea="360, 257, 23, 13" CvTextArgument="Yes" CvType="Button" DesignTimeRectangle="323, 248, 102, 35" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='6' title='&amp;amp;Yes' /&gt;" Guid="48fa802f-41ec-41f4-8bd8-03f87e759d29" ScopeSelectorArgument="&lt;wnd app='explorer.exe' cls='#32770' title='Delete File' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="219c41c1e20becf29e32ad40cd0015ea.png" xmlns="">0ceYdItjolkOYhQHurXvwVA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

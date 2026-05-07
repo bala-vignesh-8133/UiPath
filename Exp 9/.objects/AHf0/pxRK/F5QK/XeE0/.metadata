@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Courses",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "XeE0gv-JHUyx0G6Fc2yWtg",
+  "Reference": "PlXMXfcUTkq-Vz1yzzEYeA/XeE0gv-JHUyx0G6Fc2yWtg",
+  "ParentRef": "PlXMXfcUTkq-Vz1yzzEYeA/F5QKF3rXZk2NAWTzOHGEIg",
+  "Created": "2026-03-16T06:54:11.0163363Z",
+  "Updated": "2026-03-16T06:54:11.0163363Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

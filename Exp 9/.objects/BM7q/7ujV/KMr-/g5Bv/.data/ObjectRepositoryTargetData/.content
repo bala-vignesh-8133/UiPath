@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZsF5q3br3ECh9Duj0qJAVg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="5a26c5e2-06c0-4cc4-9c4d-afb70c119730" CvTextArea="270, 384, 184, 22" CvTextArgument="RIT ERP LOGIN i" CvType="Text" DesignTimeRectangle="272, 375, 190, 38" DesignTimeScaleFactor="1.25" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H3' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H3' type='' class='LC20lb MBeuO DKV0Md' aaname='RIT ERP LOGIN' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='RIT ERP LOGIN' /&gt;" Guid="3c7fed79-ae68-4ec4-b1e6-8c82b5413ce3" ScopeSelectorArgument="&lt;html app='chrome.exe' title='riterp - Google Search' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="d45a4777678a41ad6c733cc774904b77.png" xmlns="">0q3TSkTtR2UqeoJ1XrNTskw</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

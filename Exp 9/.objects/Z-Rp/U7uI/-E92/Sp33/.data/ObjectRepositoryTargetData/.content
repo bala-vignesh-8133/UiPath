@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4_5vLeIQkUq4vgEXmiL2ww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 0, 1920, 1080" DesignTimeScaleFactor="1.25" Guid="df4e1afd-3ff8-4a28-98ad-61a0699be0bf" ScopeSelectorArgument="&lt;wnd app='nvidia overlay.exe' cls='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="225387461615f25d8f0a597e9df69f49.png" xmlns="">0yp5gJQZVmkiSaOMWBUIF7g</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

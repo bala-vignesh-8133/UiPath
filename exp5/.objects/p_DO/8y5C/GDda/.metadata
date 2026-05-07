@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome UiPath automation platform drive AI tr",
+  "Type": "Screen",
+  "Id": "GDda18sg202BBqdh-x2NZQ",
+  "Reference": "8eHroMbh-kC1SYBdiqq0GQ/GDda18sg202BBqdh-x2NZQ",
+  "ParentRef": "8eHroMbh-kC1SYBdiqq0GQ/8y5CToSjLU2WPpc11YiPvQ",
+  "Created": "2026-02-05T05:34:32.3542452Z",
+  "Updated": "2026-02-05T05:34:32.3542452Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

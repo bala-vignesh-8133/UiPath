@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome: New tab - Google Chrome",
+  "Type": "App",
+  "Id": "hj6kFnoAuEmqRbZhPSWaNA",
+  "Reference": "Ju6SXKze3EmNoPxKVF2Z_g/hj6kFnoAuEmqRbZhPSWaNA",
+  "Created": "2026-03-23T08:56:03.9442286Z",
+  "Updated": "2026-03-23T08:56:03.9442286Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

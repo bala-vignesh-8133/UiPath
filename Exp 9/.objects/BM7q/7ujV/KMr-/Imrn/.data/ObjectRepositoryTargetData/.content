@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="pMHcVmFyC0GAvBcyUbvS8g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" CVScreenId="af07bf21-dd5d-4261-8c6e-bb8b19cc123d" CvElementArea="498, 485, 929, 75" CvType="InputBox" DesignTimeRectangle="701, 531, 536, 38" DesignTimeScaleFactor="1.25" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='RIT ERP LOGIN' role='document' /&gt;&lt;ctrl name='Register No.' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='RIT ERP LOGIN' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Register No.' role='editable text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="cfef9d2b-035b-46be-97e0-167f45c57750" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='RIT ERP LOGIN - Google Chrome' /&gt;" SearchSteps="Selector, CV" SelectionStrategy="AA" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="0289769e29a8011bd2af4ff6db26f81f.png" xmlns="">02tTwSWzpqk2hhQOfQA_rmQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

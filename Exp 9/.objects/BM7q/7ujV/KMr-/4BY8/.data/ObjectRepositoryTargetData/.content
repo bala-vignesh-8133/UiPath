@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="A0_xnxSkd0mJA6Q02QUzHg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" CVScreenId="af07bf21-dd5d-4261-8c6e-bb8b19cc123d" CvTextArea="675, 732, 559, 16" CvTextArgument="YouTube GitHub Ramco Institute... LeetCode Ramco" CvType="Text" DesignTimeRectangle="701, 724, 536, 62" DesignTimeScaleFactor="1.25" ElementType="Button" FullSelectorArgument="&lt;ctrl name='RIT ERP LOGIN' role='document' /&gt;&lt;ctrl name='Login' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='RIT ERP LOGIN' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Login' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Login' /&gt;" Guid="755097be-3018-4b3e-b67c-c981d76e6578" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='RIT ERP LOGIN - Google Chrome' /&gt;" SearchSteps="Selector, CV" SelectionStrategy="AA" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="5de701c0cf0be549870f1e92905c2d87.png" xmlns="">0MjpgO4cxuEWDBA0tyATWLg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

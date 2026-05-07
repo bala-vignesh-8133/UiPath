@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Label 'Empty Recycle Bin'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "McuZiG6T0ECFycGEu0dgEw",
+  "Reference": "8n996Ien702ZA3CTGVaOQw/McuZiG6T0ECFycGEu0dgEw",
+  "ParentRef": "8n996Ien702ZA3CTGVaOQw/rY4_GgvDK0aINyAY9dAlVA",
+  "Created": "2026-01-19T05:18:10.0712006Z",
+  "Updated": "2026-01-19T05:18:10.0712006Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

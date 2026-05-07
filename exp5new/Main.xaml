@@ -1,0 +1,187 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="818.8000000000001,1416.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="username" />
+      <Variable x:TypeArguments="x:String" Name="uniquename" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="451.2,273.6" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Enter your name:" Title="Unique Name Genrator" TopMost="False">
+      <ui:InputDialog.Result>
+        <OutArgument x:TypeArguments="x:String">[username]</OutArgument>
+      </ui:InputDialog.Result>
+    </ui:InputDialog>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Find Unicorn Name" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="451.2,1120" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="f6303b40-6635-40b7-acb0-3b6ae121ee64" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,926.4" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'What is your name?*'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="f6303b40-6635-40b7-acb0-3b6ae121ee64" Text="[username]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="rpasamples.com/findunicornname" CVScreenId="8a1e3a64-a7a2-4369-a381-7f9d4508b007" ContentHash="FoOV1dJEP0SCMLbjNrh8pg" CvElementArea="743, 318, 454, 54" CvType="InputBox" DesignTimeRectangle="744, 318, 452, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='txtName' tag='INPUT' type='text' class='text-input set-font' placeholder='Enter your name' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="e2f1331c-edec-4b4d-9cad-a1d398da57e9" InformativeScreenshot="181b9a2823c9ee7688de27458ad92cc7.jpg" IsResponsive="True" Reference="VMIvrCsGaUKOjEys6MBN_w/QnEN5PqgU0Krvmg01m_Efg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Find Unicorn Name' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="8a1e3a64-a7a2-4369-a381-7f9d4508b007" CvTextArea="741, 292, 193, 18" CvTextArgument="What is your name?*" CvType="Text" DesignTimeRectangle="744, 287, 190, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='label' tag='SPAN' type='' aaname='What is your name?*' matching:class='fuzzy' fuzzylevel:class='0.0' fuzzylevel:aaname='0.0' check:innerText='What is your name?*' /&gt;" Guid="4a0301b6-8eb8-496f-8894-5d5ebd1b838a" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Get Unicorn Name'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,312" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="f6303b40-6635-40b7-acb0-3b6ae121ee64" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="rpasamples.com/findunicornname" CVScreenId="8a1e3a64-a7a2-4369-a381-7f9d4508b007" ContentHash="ZmMGVm75V0S6ggsBNtyUPw" CvElementArea="854, 574, 230, 59" CvTextArea="880, 595, 176, 18" CvTextArgument="Get Unicorn Name" CvType="Button" DesignTimeRectangle="857, 575, 225, 55" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='getNameButton' tag='BUTTON' /&gt;" Guid="0d7a823c-7a7b-42e1-bad3-5aa2469013ab" InformativeScreenshot="f032c625fe8a7ed0c2718382b90198bf.jpg" Reference="VMIvrCsGaUKOjEys6MBN_w/cmz8RbAC3UKOZQMPk50SmA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Find Unicorn Name' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="Disappears">
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NGetText DisplayName="Get Text 'This is your unicorn na…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,142.4" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="f6303b40-6635-40b7-acb0-3b6ae121ee64" TextString="[uniquename]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="rpasamples.com/findunicornname" CVScreenId="426ff4ed-10ec-49f2-8267-5775508b65fc" ContentHash="9Cgx4InjG0-JQpfz7BdOdA" CvType="AnyWordGroup" DesignTimeRectangle="852, 734, 259, 28" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='lblUnicornName' tag='DIV' type='' class='output-text' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="6b08cf75-2cf3-41c0-912d-c263cde199c9" InformativeScreenshot="04170814e057af965f60d3772094b816.jpg" Reference="VMIvrCsGaUKOjEys6MBN_w/cYwHhNNdI0K4vel4F9QvHA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Find Unicorn Name' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="426ff4ed-10ec-49f2-8267-5775508b65fc" CvTextArea="847, 676, 240, 18" CvTextArgument="This is your unicorn name" CvType="Text" DesignTimeRectangle="850, 671, 238, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='outputBlock' tag='SPAN' type='' class='output-block-title' aaname='This is your unicorn name' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='This is your unicorn name' /&gt;" Guid="006e8d6d-af85-42ad-92dd-33ebaecf7e91" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <ui:WriteTextFile FileName="{x:Null}" Output="{x:Null}" DisplayName="Write Text File" File="[LocalResource.FromPath(&quot;C:\\Users\\BalaV\\OneDrive\\Pictures\\uniquename.txt&quot;)]" sap:VirtualizedContainerService.HintSize="416,166.4" sap2010:WorkflowViewState.IdRef="WriteTextFile_1" Text="[uniquename]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="SREgafR6ikq72-BSK10Hag" IconBase64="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" InformativeScreenshot="31e24cab20c7573791d1e025ae0b25bb.jpg" Reference="VMIvrCsGaUKOjEys6MBN_w/WRg9ldDZQ0Si8Zyj3rKFng" Selector="&lt;html app='chrome.exe' title='Find Unicorn Name' /&gt;" Url="https://www.rpasamples.com/findunicornname" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

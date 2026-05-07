@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NbrTuyvAHkSj-TcKKbkd0w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ritrjpm450.examly.io/login" CVScreenId="4436db98-4cff-435e-8321-eed662117877" CvElementArea="1126, 496, 480, 54" CvType="InputBox" DesignTimeRectangle="1129, 498, 475, 50" DesignTimeScaleFactor="1.25" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='email' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='email' tag='INPUT' type='text' class='t-w-full t-max-w-[23.75rem] t-h-40 t-border t-border-solid t-rounded-md !t-text-black t-border-neutral-2 t-bg-accent-3 t-px-10 t-text-medium lg:t-text-medium t-font-medium focus:t-shadow-[0_0_0_0.2rem] focus:t-shadow-primary/10 hover:t-shadow-[0_0_0_0.2rem] hover:t-shadow-primary/10 ng-untouched ng-pristine ng-invalid' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="03e2d2d2-3c42-4003-9392-3c0102b8f4c2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ramco Institute of Technology' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="4436db98-4cff-435e-8321-eed662117877" CvTextArea="1127, 459, 57, 21" CvTextArgument="Email" CvType="Text" DesignTimeRectangle="1129, 456, 56, 28" FullSelectorArgument="&lt;webctrl tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='SPAN' type='' class='t-text-black t-font-medium t-text-medium lg:t-text-big' aaname=' Email ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Email' /&gt;" Guid="a45e6aa9-b12b-4742-a9b1-d1183b328bdd" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="de9e8200f6878dc7660774b8f71d5712.png" xmlns="">0SzipRFSup0uaauWx9Nlppg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

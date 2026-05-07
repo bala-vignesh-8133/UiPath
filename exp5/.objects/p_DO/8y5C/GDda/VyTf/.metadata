@@ -1,0 +1,14 @@
+﻿{
+  "Name": "UiPath earned the highe…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "VyTf_J4k-EqMmcuwgUjdbg",
+  "Reference": "8eHroMbh-kC1SYBdiqq0GQ/VyTf_J4k-EqMmcuwgUjdbg",
+  "ParentRef": "8eHroMbh-kC1SYBdiqq0GQ/GDda18sg202BBqdh-x2NZQ",
+  "Created": "2026-02-05T05:36:06.7280378Z",
+  "Updated": "2026-02-05T05:36:06.7280378Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

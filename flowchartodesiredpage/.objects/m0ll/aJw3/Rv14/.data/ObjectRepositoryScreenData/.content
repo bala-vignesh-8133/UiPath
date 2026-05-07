@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="H-R_XmID9EmY7UNuvI8WOg" Reference="nCRDNZu5e0O9SKdOk-31zA/Rv14RrAoDkinVoxOohlxlg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="3yP-t2jzXkeqJXmI_rsljA" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAJkSURBVDhPpZPLTxNRGMXvEgQFgdICio+4tzONf4JCeaO8FIlEN4aNK1f6Pxi14rNP2gooIGJbpuUxMEALLWiMhkhi3OHeTh/TTj3m3qm8dGNc/DKZ+8055zs3GQKA/A9E3Tg7oEarpFzMIP1c1++DnqnRakldq5Gyq8ekTPi4pKzUSsryCSktnZLSkXMDJBvRQQ0fQi5SiNxqwS6RAqjhQjbLLhchu1SMjHQYyuIRKAulSM8fRUqsAaFDdaUIH2Zr4fGZ4PWb4PWZ4HlngmeKh/stj6FJHq4JDq4xDs7XHGK+k5rBXBkIdaYm7ikTWpy9aHH1ak/HFfR4bqB76DoaX3Sh4VknGp5cgnmwHY5RIxOnZstB6FqZpWK4J3k02y/vQMWb37ewub2FLuc1NDztgPnxRdQ/aod9RDNIUgPaiZoMveHRZO1Gk7WHEfgcQiqVYgQ+BWHOp9db2mAfNrL05EwFiLJQAmWxBK5xHo3Pu3agqZvbXxgdtj6YB2l6G+oetsL20ojkTDmSoQqQtFgKRSyFc4xna+6l09aHDutVLZmKLa2oe9CSN6hAIqQDobdJcbziWEfK7Yk7cIQ9iH3bYDhW3LjpvcXEF+43w+oxMnEiWAnCbnOuDPYRjqX4Pwo73Q8yGh3D+XuNmkGwErKgB2FdZsthH+ZYv4OivUS/rmsGbo6J5WlqENKxPmuTp2Hzcoi+t+xjbWOXeekuE0fGzzBxPGAAoaskgjqt09+gM/qNoK1MhfK0gYnj/ioQWdD3y0KlmPhNME/+nc5kQS/K0xSDGA8YxLi/ivHDV93/x+/5r/wCSqC8sUNJIg8AAAAASUVORK5CYII=" Reference="nCRDNZu5e0O9SKdOk-31zA/Rv14RrAoDkinVoxOohlxlg" Selector="&lt;html app='chrome.exe' title='Home - Classroom' /&gt;" Url="https://classroom.google.com/" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="af319539322b50de4baf24ae28ca7ad8.jpg" xmlns="">0yxGqnCfcE0SXfrO8IhEJGA</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

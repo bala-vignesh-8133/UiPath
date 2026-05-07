@@ -1,0 +1,192 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="826.8000000000001,1462.4" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome RIT ERP LOGIN" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="451.2,1439.2" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="75aab0eb-faba-4c0e-b9d1-fdeaa69bc4a6" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,1245.6" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Username'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,193.6" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="75aab0eb-faba-4c0e-b9d1-fdeaa69bc4a6" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="erp.ritrjpm.edu.in/login.php" ContentHash="zzdyiG_Vo0WnzmGhkvriKg" DesignTimeRectangle="701, 530, 536, 37" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='' placeholder='Register No.' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="7cd90b19-4735-4700-a5e6-a0ffcbcf0386" InformativeScreenshot="7f50a16b506186696e082ae28cbf3803.jpg" IsResponsive="True" Reference="_xqxckDZxE6XzQDcyXpMwg/LLSiexluaUmtO4fBW0lebw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RIT ERP LOGIN' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="705, 492, 528, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' aaname='Username' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Username' /&gt;" Guid="310013f3-b87a-4343-88cf-254b6fddd683" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Username'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="75aab0eb-faba-4c0e-b9d1-fdeaa69bc4a6" Text="953623244004" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="erp.ritrjpm.edu.in/login.php" ContentHash="zzdyiG_Vo0WnzmGhkvriKg" DesignTimeRectangle="701, 530, 536, 37" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='' placeholder='Register No.' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="7cd90b19-4735-4700-a5e6-a0ffcbcf0386" InformativeScreenshot="7f50a16b506186696e082ae28cbf3803.jpg" IsResponsive="True" Reference="_xqxckDZxE6XzQDcyXpMwg/LLSiexluaUmtO4fBW0lebw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RIT ERP LOGIN' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="705, 492, 528, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' aaname='Username' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Username' /&gt;" Guid="310013f3-b87a-4343-88cf-254b6fddd683" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Login'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,193.6" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="75aab0eb-faba-4c0e-b9d1-fdeaa69bc4a6" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="erp.ritrjpm.edu.in/login.php" ContentHash="aJMuUzlUhEafyDFpGN7UFw" DesignTimeRectangle="701, 646, 536, 37" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='password' class='' placeholder='DD-MM-YYYY' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="c6b1b5ee-2e7f-4d7e-8a91-5a7c8e4bc9b1" InformativeScreenshot="1c43ace41038bb416200d4a8c22530b9.jpg" Reference="_xqxckDZxE6XzQDcyXpMwg/JMPJJWNcsUewNLBYra6K1w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RIT ERP LOGIN' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="705, 607, 528, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Password' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Password' /&gt;" Guid="166df621-09aa-4129-9911-9816710d5876" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Login'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="75aab0eb-faba-4c0e-b9d1-fdeaa69bc4a6" Text="28-07-2005" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="erp.ritrjpm.edu.in/login.php" ContentHash="aJMuUzlUhEafyDFpGN7UFw" DesignTimeRectangle="701, 646, 536, 37" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='password' class='' placeholder='DD-MM-YYYY' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="c6b1b5ee-2e7f-4d7e-8a91-5a7c8e4bc9b1" InformativeScreenshot="1c43ace41038bb416200d4a8c22530b9.jpg" Reference="_xqxckDZxE6XzQDcyXpMwg/JMPJJWNcsUewNLBYra6K1w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RIT ERP LOGIN' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="705, 607, 528, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Password' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Password' /&gt;" Guid="166df621-09aa-4129-9911-9816710d5876" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'ERP Login Username 9536…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,193.6" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="75aab0eb-faba-4c0e-b9d1-fdeaa69bc4a6" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="erp.ritrjpm.edu.in/login.php" ContentHash="C5zr2iIA00GO5tKY4rg19Q" DesignTimeRectangle="241, 714, 535, 62" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="bfa1fd3b-6fce-4b93-b3c8-67134a281fa2" InformativeScreenshot="c1278ef1531941eb5e1ccc74debb45d0.jpg" Reference="_xqxckDZxE6XzQDcyXpMwg/z1eXAzUxy0ShaTV42dyc_Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RIT ERP LOGIN' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,113.6" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Successfully logged into RIT ERP SYSTEM&quot;]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="Xgq3EZ6xfkmnhZ0AMXWKWg" IconBase64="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" InformativeScreenshot="e4ff579728f890000edc99af4fe98839.jpg" Reference="_xqxckDZxE6XzQDcyXpMwg/g9g1qbUcW0-tb1CbHkQGGQ" Selector="&lt;html app='chrome.exe' title='RIT ERP LOGIN' /&gt;" Url="https://www.erp.ritrjpm.edu.in/login.php" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

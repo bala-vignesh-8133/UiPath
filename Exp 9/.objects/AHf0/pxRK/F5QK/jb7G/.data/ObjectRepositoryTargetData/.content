@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iJxnmvFKKU6ld6HxkvPpgg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ritrjpm450.examly.io/pwd" CVScreenId="e7944fdd-e6d1-426f-85f8-37d4bdd79340" CvElementArea="1127, 614, 479, 53" CvType="InputBox" DesignTimeRectangle="1129, 616, 475, 50" DesignTimeScaleFactor="1.25" ElementType="InputBoxPassword" FullSelectorArgument="&lt;webctrl id='password' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='t-w-full t-max-w-[23.75rem] t-h-40 t-border t-border-solid t-rounded-md !t-text-black t-border-neutral-2 t-bg-accent-3 t-px-10 t-text-medium lg:t-text-medium t-font-medium focus:t-shadow-[0_0_0_0.2rem] focus:t-shadow-primary/10 hover:t-shadow-[0_0_0_0.2rem] hover:t-shadow-primary/10 ng-untouched ng-pristine ng-invalid' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b7fad5ad-2008-465c-aea7-218a964699be" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ramco Institute of Technology' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e7944fdd-e6d1-426f-85f8-37d4bdd79340" CvTextArea="1126, 579, 101, 20" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="1129, 575, 98, 28" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname=' Password ' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname=' Password ' tag='SPAN' type='' class='t-text-black t-font-medium t-text-medium lg:t-text-big' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Password' /&gt;" Guid="37ecfae6-4bec-4f87-a1f8-84e75bb1e69e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="8b5caf35c9d0dbb667041475cccd8649.png" xmlns="">0FpKvA7g1k0-ucuXNYzzuhg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

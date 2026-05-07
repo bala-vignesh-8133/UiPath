@@ -1,0 +1,12 @@
+﻿{
+  "Name": "NVIDIA GeForce Overlay",
+  "Type": "App",
+  "Id": "avjxXA4FT0S16sxd7iEm8A",
+  "Reference": "8n996Ien702ZA3CTGVaOQw/avjxXA4FT0S16sxd7iEm8A",
+  "Created": "2026-02-23T03:35:53.8226322Z",
+  "Updated": "2026-02-23T03:35:53.8226322Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

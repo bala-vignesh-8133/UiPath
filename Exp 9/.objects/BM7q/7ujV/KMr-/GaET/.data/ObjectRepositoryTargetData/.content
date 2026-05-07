@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kNf0nxIII0yuDcZ-XuzjsA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ritrjpm450.examly.io/login" CVScreenId="2c8baf10-d860-4f33-97f9-1852f4562238" CvElementArea="1127, 584, 477, 53" CvTextArea="1342, 600, 48, 20" CvTextArgument="Next" CvType="Button" DesignTimeRectangle="1129, 585, 475, 50" DesignTimeScaleFactor="1.25" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='' class='t-block t-rounded-4 t-outline-none t-border-none t-m-auto t-relative t-font-medium t-transition-[all_0.2s_ease-in-out] t-w-full t-bg-primary t-text-white t-h-40' aaname='Next' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Next' /&gt;" Guid="042b84e9-bac7-4a9a-8a67-fcd120ac1b77" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ramco Institute of Technology' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="2c8baf10-d860-4f33-97f9-1852f4562238" CvElementArea="1127, 584, 477, 53" CvTextArea="1342, 600, 48, 20" CvTextArgument="Next" CvType="Button" DesignTimeRectangle="1345, 596, 44, 28" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Next' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Next' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Next' /&gt;" Guid="743ce338-d566-4455-9ee4-5ddd7c34b6b5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="1578b990262ad5909debd71738730804.png" xmlns="">0d7CpOOZciUuA1gm7P8NMfQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

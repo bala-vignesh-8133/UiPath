@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome A. P. J. Abdul Kalam - Wikipedia",
+  "Type": "App",
+  "Id": "sI0nsmYlkk-CT_aW1AVBFQ",
+  "Reference": "8eHroMbh-kC1SYBdiqq0GQ/sI0nsmYlkk-CT_aW1AVBFQ",
+  "Created": "2026-02-23T04:25:23.6605895Z",
+  "Updated": "2026-02-23T04:25:23.6605895Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

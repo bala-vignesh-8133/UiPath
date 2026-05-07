@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome RIT ERP LOGIN",
+  "Type": "App",
+  "Id": "R9u4PCNhXkKufCIWbt33Pw",
+  "Reference": "_xqxckDZxE6XzQDcyXpMwg/R9u4PCNhXkKufCIWbt33Pw",
+  "Created": "2026-03-16T05:26:28.8656201Z",
+  "Updated": "2026-03-16T05:26:28.8656201Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

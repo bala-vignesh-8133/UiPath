@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Next",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "4HP4ImecXEaZv24JfgHx-w",
+  "Reference": "q1UBEm3BGUWZcY-SnQR-PA/4HP4ImecXEaZv24JfgHx-w",
+  "ParentRef": "q1UBEm3BGUWZcY-SnQR-PA/mztSpBWAB0ydB0ukNwBgUg",
+  "Created": "2026-04-04T02:47:00.3458001Z",
+  "Updated": "2026-04-04T02:47:00.3458001Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

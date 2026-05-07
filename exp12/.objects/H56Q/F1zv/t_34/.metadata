@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Amazon.in  apple(1)",
+  "Type": "Screen",
+  "Id": "t_34Pz0lUUmLePfsQvrb0g",
+  "Reference": "y1-mnRaOnE-Uash2i9lcfA/t_34Pz0lUUmLePfsQvrb0g",
+  "ParentRef": "y1-mnRaOnE-Uash2i9lcfA/F1zvIZ2mY0uzXYxun68UFg",
+  "Created": "2026-04-06T04:37:05.1999684Z",
+  "Updated": "2026-04-06T04:37:05.1999684Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

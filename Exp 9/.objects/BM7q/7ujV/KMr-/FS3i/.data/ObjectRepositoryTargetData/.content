@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vL2HssTqJk6YePtUwrd-EQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" DesignTimeRectangle="687, 467, 564, 386" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;ctrl name='RIT ERP LOGIN' role='document' /&gt;&lt;ctrl idx='3' role='grouping' /&gt;" FuzzySelectorArgument="&lt;ctrl name='RIT ERP LOGIN' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='' role='grouping' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:fulltext='Username&amp;#xD;&amp;#xA;Password&amp;#xD;&amp;#xA;Login &amp;#xA;&amp;#xD;&amp;#xA;Forgot Password Click Here.' /&gt;" Guid="3963d41a-4f02-44fe-91dd-328004927aa9" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='RIT ERP LOGIN - Google Chrome' /&gt;" SearchSteps="Selector" SelectionStrategy="AA" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="ef3ebd62ae75cefc063093c679a88ebb.png" xmlns="">0OmBCT3ntZEey8HpxRlOfHQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

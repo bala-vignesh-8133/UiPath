@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="C5zr2iIA00GO5tKY4rg19Q" Reference="_xqxckDZxE6XzQDcyXpMwg/z1eXAzUxy0ShaTV42dyc_Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="erp.ritrjpm.edu.in/login.php" DesignTimeRectangle="241, 714, 535, 62" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="bfa1fd3b-6fce-4b93-b3c8-67134a281fa2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RIT ERP LOGIN' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c1278ef1531941eb5e1ccc74debb45d0.jpg" xmlns="">0MbwfntcbDkiT9r4G0SbmtA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

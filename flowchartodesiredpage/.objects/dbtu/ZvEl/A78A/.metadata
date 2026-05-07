@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome YouTube",
+  "Type": "Screen",
+  "Id": "A78AzVYJ2EKISx0TqV6-pw",
+  "Reference": "nCRDNZu5e0O9SKdOk-31zA/A78AzVYJ2EKISx0TqV6-pw",
+  "ParentRef": "nCRDNZu5e0O9SKdOk-31zA/ZvElT4B2U06cL_apcjkLjA",
+  "Created": "2026-02-24T09:45:25.7021379Z",
+  "Updated": "2026-02-24T09:45:25.7021379Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

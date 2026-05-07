@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome: Gmail",
+  "Type": "Screen",
+  "Id": "osHqI8s7sUWd9ELjy9VYyw",
+  "Reference": "PlXMXfcUTkq-Vz1yzzEYeA/osHqI8s7sUWd9ELjy9VYyw",
+  "ParentRef": "PlXMXfcUTkq-Vz1yzzEYeA/SdrIP9xtR0KyQvbHT-EFgg",
+  "Created": "2026-03-16T06:08:10.9052487Z",
+  "Updated": "2026-03-16T06:08:10.9052487Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

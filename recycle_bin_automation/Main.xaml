@@ -1,0 +1,166 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Triggers</x:String>
+      <x:String>UiPath.Platform.Triggers</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Triggers</x:String>
+      <x:String>UiPath.Platform.Triggers.Scope</x:String>
+      <x:String>System.ComponentModel</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="897.2,972.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="RecycleBinFolder" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Recycle Bin - File Explorer" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="483.2,949.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="b94cd50c-fca7-470b-9b6b-5c39473f8d0e" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence sap2010:Annotation.AnnotationText="" DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,659.2" sap2010:WorkflowViewState.IdRef="Sequence_4">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Label 'Empty Recycle Bin''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,225.6" sap2010:WorkflowViewState.IdRef="NClick_4" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b94cd50c-fca7-470b-9b6b-5c39473f8d0e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="934424d0-e6ba-4c96-9173-0638c26ea957" ContentHash="rRf9BsjjdUmju7gHbxgAzw" CvTextArea="775, 133, 123, 18" CvTextArgument="Empty Recycle Bin" CvType="Text" DesignTimeRectangle="776, 135, 123, 17" ElementType="Text" Guid="3128be00-cfcb-4fe6-9d94-ff5104b065f1" InformativeScreenshot="c3c34f06299c0d2537c16e06aacdb9af.png" Reference="8n996Ien702ZA3CTGVaOQw/McuZiG6T0ECFycGEu0dgEw" ScopeSelectorArgument="&lt;wnd app='explorer.exe' cls='CabinetWClass' title='Recycle Bin - File Explorer' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="Label 'Label 'Empty Recycle Bin''" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Target>
+                    <uix:TargetAnchorable CVScreenId="934424d0-e6ba-4c96-9173-0638c26ea957" ContentHash="rRf9BsjjdUmju7gHbxgAzw" CvTextArea="775, 133, 123, 18" CvTextArgument="Empty Recycle Bin" CvType="Text" DesignTimeRectangle="776, 135, 123, 17" ElementType="Text" Guid="3128be00-cfcb-4fe6-9d94-ff5104b065f1" InformativeScreenshot="c3c34f06299c0d2537c16e06aacdb9af.png" Reference="8n996Ien702ZA3CTGVaOQw/McuZiG6T0ECFycGEu0dgEw" ScopeSelectorArgument="&lt;wnd app='explorer.exe' cls='CabinetWClass' title='Recycle Bin - File Explorer' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                  </uix:VerifyExecutionOptions.Target>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '&amp;Yes'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,225.6" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b94cd50c-fca7-470b-9b6b-5c39473f8d0e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="e246f731-45b3-4965-9dab-b9c928db82dc" ContentHash="Utp7bqFmyEa0y8Nr4XXVVg" CvElementArea="323, 92, 102, 35" CvTextArea="361, 102, 22, 13" CvTextArgument="Yes" CvType="Button" DesignTimeRectangle="323, 93, 102, 35" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='6' title='&amp;amp;Yes' /&gt;" Guid="62ac06ce-4e39-4c85-8ce2-84b3de8a4542" InformativeScreenshot="c6622ed49e331b1f26c541f572747e4c.png" Reference="8n996Ien702ZA3CTGVaOQw/oydi-WRa-EiToLXxmM9Wiw" ScopeSelectorArgument="&lt;wnd app='explorer.exe' cls='#32770' title='Delete Multiple Items' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,115.2" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Successfully deleted all files in recycle bin&quot;]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-9, -9, 1938, 1038" Arguments="Shell:RecycleBinFolder" ContentHash="R-ZNbbwC00u0c1pvR5QI8Q" FilePath="C:\Windows\explorer.exe" IconBase64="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" InformativeScreenshot="d5d977bc538ef63b8b2c5f3782d81cca.png" Reference="8n996Ien702ZA3CTGVaOQw/rY4_GgvDK0aINyAY9dAlVA" Selector="&lt;wnd app='explorer.exe' cls='CabinetWClass' title='Recycle Bin - File Explorer' /&gt;" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

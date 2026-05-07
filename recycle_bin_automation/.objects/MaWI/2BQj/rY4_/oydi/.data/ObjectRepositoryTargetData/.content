@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Utp7bqFmyEa0y8Nr4XXVVg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e246f731-45b3-4965-9dab-b9c928db82dc" CvElementArea="323, 92, 102, 35" CvTextArea="361, 102, 22, 13" CvTextArgument="Yes" CvType="Button" DesignTimeRectangle="323, 93, 102, 35" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='6' title='&amp;amp;Yes' /&gt;" Guid="62ac06ce-4e39-4c85-8ce2-84b3de8a4542" ScopeSelectorArgument="&lt;wnd app='explorer.exe' cls='#32770' title='Delete Multiple Items' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c6622ed49e331b1f26c541f572747e4c.png" xmlns="">0wAjpCMa_tke0gDeAjGrmzQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

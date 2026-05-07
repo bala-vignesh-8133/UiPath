@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zlOkw2SD5E6jYBePXSzgew" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="5a26c5e2-06c0-4cc4-9c4d-afb70c119730" CvType="AnyWordGroup" DesignTimeRectangle="272, 375, 190, 38" DesignTimeScaleFactor="1.25" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H3' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H3' type='' class='LC20lb MBeuO DKV0Md' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="ab3197ae-3c30-4ed5-870b-6fa0c5452c67" ScopeSelectorArgument="&lt;html app='chrome.exe' title='riterp - Google Search' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="0be5f5302205c0a3a81580c770e4e256.png" xmlns="">0M2XBOZeGo02FK1VZ_rSwhQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome UiPath automation platform drive AI transformation with agentic automation  Ui",
+  "Type": "App",
+  "Id": "p_DOU6ckHkSI2S9mMiBq8Q",
+  "Reference": "8eHroMbh-kC1SYBdiqq0GQ/p_DOU6ckHkSI2S9mMiBq8Q",
+  "Created": "2026-02-05T05:34:32.0457102Z",
+  "Updated": "2026-02-05T05:34:32.0457102Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

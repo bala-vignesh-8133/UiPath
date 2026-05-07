@@ -1,0 +1,13 @@
+﻿{
+  "Name": "if(window.mix_csa){wind…",
+  "Type": "Element",
+  "Id": "icFfcPrdAUGBs8disrXu3w",
+  "Reference": "y1-mnRaOnE-Uash2i9lcfA/icFfcPrdAUGBs8disrXu3w",
+  "ParentRef": "y1-mnRaOnE-Uash2i9lcfA/53Lb0ljXUkaKbJ7rQuVg3w",
+  "Created": "2026-04-13T05:30:19.3098578Z",
+  "Updated": "2026-04-13T05:30:19.3098578Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ga7u20tdR0uIRtuIzKohHA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" DesignTimeRectangle="321, 353, 194, 23" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;ctrl name='riterp - Google Search' role='document' /&gt;&lt;ctrl name='RIT ERP LOGIN RIT ERP LOGIN https://www.erp.ritrjpm.edu.in' role='link' /&gt;&lt;ctrl idx='3' role='grouping' /&gt;" FuzzySelectorArgument="&lt;ctrl name='riterp - Google Search' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='RIT ERP LOGIN RIT ERP LOGIN https://www.erp.ritrjpm.edu.in' role='link' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='' role='grouping' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='https://www.erp.ritrjpm.edu.in' /&gt;" Guid="1621be03-fbae-427c-a0ac-2fde147e66c9" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='riterp - Google Search - Google Chrome' /&gt;" SearchSteps="Selector" SelectionStrategy="AA" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="c3901916b73f94c91a7b8837f8d27d8f.png" xmlns="">0_ojMKu2jdUqw_h_6vJZSHQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

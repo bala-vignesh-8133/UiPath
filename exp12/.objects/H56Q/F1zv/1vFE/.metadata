@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Online Shopping site in India Shop Onl",
+  "Type": "Screen",
+  "Id": "1vFEWI3czkWQXGeur7_03A",
+  "Reference": "y1-mnRaOnE-Uash2i9lcfA/1vFEWI3czkWQXGeur7_03A",
+  "ParentRef": "y1-mnRaOnE-Uash2i9lcfA/F1zvIZ2mY0uzXYxun68UFg",
+  "Created": "2026-04-06T03:44:06.2305006Z",
+  "Updated": "2026-04-06T03:44:06.2305006Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
